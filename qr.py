@@ -2,7 +2,7 @@ import qrcode
 from PIL import Image
 
 # YOUR GITHUB PAGE LINK
-my_link = "https://MargiRes.github.io/qrcode/"
+my_link = "https://marjires.github.io/mama-s-day/"
 
 # CREATE QR
 qr = qrcode.QRCode(
