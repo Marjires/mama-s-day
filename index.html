@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Mother's Day 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    overflow:hidden;
+    height:100vh;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fbc2eb);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+}
+
+/* ANIMATED BACKGROUND */
+
+.bg{
+    position:absolute;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+}
+
+.heart{
+    position:absolute;
+    bottom:-100px;
+    animation:float 10s linear infinite;
+    opacity:0.7;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(0) rotate(0deg);
+        opacity:0;
+    }
+
+    10%{
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+/* GLASS CARD */
+
+.container{
+    width:90%;
+    max-width:380px;
+    height:92vh;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(20px);
+    border:2px solid rgba(255,255,255,0.3);
+    border-radius:35px;
+    padding:20px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.2);
+    z-index:10;
+    display:flex;
+    flex-direction:column;
+}
+
+/* TITLE */
+
+.title{
+    text-align:center;
+    font-family:'Dancing Script',cursive;
+    font-size:3rem;
+    color:white;
+    text-shadow:0 0 15px rgba(255,255,255,0.8);
+    margin-bottom:15px;
+}
+
+/* VIDEO */
+
+.video-box{
+    width:100%;
+    border-radius:25px;
+    overflow:hidden;
+    border:3px solid rgba(255,255,255,0.5);
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    margin-bottom:20px;
+}
+
+video{
+    width:100%;
+    display:block;
+}
+
+/* MESSAGE */
+
+.message{
+    flex:1;
+    overflow-y:auto;
+    padding-right:8px;
+    color:white;
+    text-align:justify;
+    line-height:1.8;
+    font-size:1rem;
+}
+
+.message::-webkit-scrollbar{
+    width:4px;
+}
+
+.message::-webkit-scrollbar-thumb{
+    background:white;
+    border-radius:10px;
+}
+
+/* GLOWING BUTTON */
+
+.btn{
+    margin-top:15px;
+    text-align:center;
+}
+
+button{
+    padding:14px 30px;
+    border:none;
+    border-radius:50px;
+    background:white;
+    color:#ff4b6e;
+    font-size:1rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 0 20px rgba(255,255,255,0.5);
+}
+
+button:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 30px rgba(255,255,255,0.8);
+}
+
+/* POPUP */
+
+.popup{
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%) scale(0);
+    width:300px;
+    background:white;
+    padding:30px;
+    border-radius:25px;
+    text-align:center;
+    transition:0.4s;
+    z-index:100;
+    box-shadow:0 15px 40px rgba(0,0,0,0.3);
+}
+
+.popup.active{
+    transform:translate(-50%,-50%) scale(1);
+}
+
+.popup h2{
+    color:#ff4b6e;
+    margin-bottom:10px;
+}
+
+.popup p{
+    color:#444;
+    line-height:1.6;
+}
+
+.popup button{
+    margin-top:15px;
+}
+
+/* MOBILE */
+
+@media(max-width:500px){
+
+.title{
+    font-size:2.5rem;
+}
+
+.message{
+    font-size:0.95rem;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- FLOATING HEARTS -->
+
+<div class="bg">
+
+<div class="heart" style="left:5%; animation-duration:8s; font-size:25px;">💖</div>
+<div class="heart" style="left:15%; animation-duration:12s; font-size:30px;">🌸</div>
+<div class="heart" style="left:25%; animation-duration:9s; font-size:20px;">❤️</div>
+<div class="heart" style="left:35%; animation-duration:11s; font-size:35px;">💗</div>
+<div class="heart" style="left:45%; animation-duration:10s; font-size:22px;">🌷</div>
+<div class="heart" style="left:55%; animation-duration:13s; font-size:28px;">💖</div>
+<div class="heart" style="left:65%; animation-duration:8s; font-size:20px;">❤️</div>
+<div class="heart" style="left:75%; animation-duration:12s; font-size:30px;">🌸</div>
+<div class="heart" style="left:85%; animation-duration:9s; font-size:25px;">💗</div>
+<div class="heart" style="left:95%; animation-duration:14s; font-size:35px;">💖</div>
+
+</div>
+
+<!-- MAIN CARD -->
+
+<div class="container">
+
+<div class="title">
+Happy Mother's Day 💖
+</div>
+
+<div class="video-box">
+<video autoplay muted loop playsinline controls>
+<source src="vid.mp4" type="video/mp4">
+</video>
+</div>
+
+<div class="message">
+
+Dear Mom, 💖<br><br>
+
+Happy Mother’s Day to the most beautiful,
+strongest, and loving woman in my life. 🌸<br><br>
+
+Thank you for every sacrifice,
+every sleepless night,
+every hug,
+and every moment you stayed beside me.<br><br>
+
+You are my inspiration,
+my comfort,
+my safe place,
+and my greatest blessing. ❤️<br><br>
+
+No words can truly describe how grateful I am
+to have you as my mother.<br><br>
+
+I hope this small surprise makes you smile
+because you deserve all the happiness in the world. 🌷<br><br>
+
+I love you forever, Mom. 💖
+
+</div>
+
+<div class="btn">
+<button onclick="showLove()">Click Me 🌸</button>
+</div>
+
+</div>
+
+<!-- POPUP -->
+
+<div class="popup" id="popup">
+
+<h2>I Love You Mom 💖</h2>
+
+<p>
+Thank you for everything you do.
+You are my greatest gift in life 🌸
+</p>
+
+<button onclick="closeLove()">Close</button>
+
+</div>
+
+<script>
+
+function showLove(){
+    document.getElementById("popup").classList.add("active");
+}
+
+function closeLove(){
+    document.getElementById("popup").classList.remove("active");
+}
+
+</script>
+
+</body>
+</html>
